@@ -1,0 +1,3 @@
+﻿  maincpp.cpp
+C:\Users\38063\Desktop\C++\Калькулятор\Калькулятор\maincpp.cpp(5,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\38063\Desktop\C++\Калькулятор\Калькулятор\maincpp.cpp(52,1): error C2059: синтаксическая ошибка: }
